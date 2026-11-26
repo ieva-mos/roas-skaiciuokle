@@ -1,5 +1,7 @@
 # ROAS skaičiuoklė
 
+**Gyva versija:** https://roas-skaiciuokle.vercel.app
+
 Mažas SaaS reklamos specialistams: įvedi biudžetą, CPC/CPM, CTR, konversijos rodiklį ir užsakymo vertę – gauni konversijas, CPA, ROAS, pelną ir lūžio tašką.
 
 **Technologijos:** Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · Stripe · Supabase · GA4 / GTM / Meta Pixel · Vercel
@@ -37,6 +39,15 @@ supabase/schema.sql        profiliai, scenarijai, RLS taisyklės
 |---|---|---|
 | `calculator_used` | pirmas reikšmės pakeitimas | custom |
 | `begin_checkout` | paspaustas „Pradėti Pro“ | `InitiateCheckout` |
+
+## Kaip sukurta su AI (Claude Code)
+
+1. **Planas.** Reikalavimai ir užduočių skaidymas su priėmimo kriterijais – [PLAN.md](PLAN.md); eiga ir įrodymai – [BUILD-STATE.md](BUILD-STATE.md).
+2. **Dokumentacija pagal versiją.** Next.js 16 turi esminių pakeitimų, todėl API tikrinta pagal įdiegtą dokumentaciją (`node_modules/next/dist/docs`), ne pagal modelio atmintį ([AGENTS.md](AGENTS.md)).
+3. **Įgyvendinimas** – Claude Code, su dizaino taisyklėmis (skills) tipografijai, spalvoms ir prieinamumui.
+4. **Testavimas** – skaičiavimų testai (`node --test`) ir naršyklės patikra per Playwright MCP: desktop ir 390 px mobile.
+5. **Nepriklausoma peržiūra.** Atskiras AI agentas peržiūrėjo kodą pagal kriterijus ir rado 4 problemas (∞/NaN prie didžiulių reikšmių, radio grupė be klaviatūros, per mažos lietimo zonos, Pro funkcijos, kurių dar nėra). Visos ištaisytos ir patikrintos.
+6. **Paleidimas** – GitHub → Vercel (automatinis deploy po kiekvieno `push`).
 
 ## Paleidimas internete (Vercel)
 

@@ -6,7 +6,7 @@ import { siteUrl, stripeConfig } from "@/lib/config";
  * Kol STRIPE_SECRET_KEY ir STRIPE_PRICE_ID nenustatyti, grąžina 503 – UI parodo pranešimą.
  */
 export async function POST(request: Request) {
-  const origin = process.env.NEXT_PUBLIC_SITE_URL ? siteUrl : new URL(request.url).origin;
+  const origin = process.env.NEXT_PUBLIC_SITE_URL?.trim() ? siteUrl : new URL(request.url).origin;
 
   const config = stripeConfig();
   if (!config) {

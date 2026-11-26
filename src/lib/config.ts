@@ -13,7 +13,7 @@ export const analyticsConfig = {
   metaPixelId: match(process.env.NEXT_PUBLIC_META_PIXEL_ID, /^\d{6,20}$/),
 };
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:3000").replace(/\/$/, "");
 
 /** Tik serveryje. */
 export function stripeConfig() {

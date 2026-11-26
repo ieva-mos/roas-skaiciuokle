@@ -13,7 +13,8 @@ Darbo eiga: koordinatorius įgyvendina 1 etapą pats, po to nepriklausoma perži
 | R1 | Integruota peržiūra | DONE | loop-reviewer FIX (4 blok.) → pataisyta: ∞/NaN riba + testas (6/6), native radio (ArrowRight → cpm patikrinta), nav min-h-11, Pro „Netrukus“ + /sekme tekstas; build/lint OK, Playwright 390px | 1 |
 
 Neblokuojantys (atidėti į 2 etapą): /api/checkout rate limit, Pro tikrinimas DB (RLS insert), server-only importas.
-Git: `git init -b main` atliktas; commit laukia vartotojo git vardo/el. pašto.
+Git: commit e045a48 (Ieva). Deploy: https://roas-skaiciuokle.vercel.app (Vercel CLI, 2026-11-26) – /, /skaiciuokle, /kainos 200; /api/checkout 503 kaip numatyta.
+Laukia: GitHub (gh auth) → repo + Vercel Git integracija.
 
 Įrankiai: git, gh, Cursor, Stripe CLI, Vercel CLI – įdiegti (2026-11-26).
 Kitas žingsnis: GitHub/Vercel/Stripe/Supabase paskyros (vartotojas), git commit, deploy.

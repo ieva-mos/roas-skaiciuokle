@@ -1,5 +1,7 @@
 # ROAS skaičiuoklė
 
+[![CI](https://github.com/ieva-mos/roas-skaiciuokle/actions/workflows/ci.yml/badge.svg)](https://github.com/ieva-mos/roas-skaiciuokle/actions/workflows/ci.yml)
+
 **Gyva versija:** https://roas-skaiciuokle.vercel.app
 
 Mažas SaaS reklamos specialistams: įvedi biudžetą, CPC/CPM, CTR, konversijos rodiklį ir užsakymo vertę – gauni konversijas, CPA, ROAS, pelną ir lūžio tašką.
@@ -47,7 +49,7 @@ supabase/schema.sql        profiliai, scenarijai, RLS taisyklės
 3. **Įgyvendinimas** – Claude Code, su dizaino taisyklėmis (skills) tipografijai, spalvoms ir prieinamumui.
 4. **Testavimas** – skaičiavimų testai (`node --test`) ir naršyklės patikra per Playwright MCP: desktop ir 390 px mobile.
 5. **Nepriklausoma peržiūra.** Atskiras AI agentas peržiūrėjo kodą pagal kriterijus ir rado 4 problemas (∞/NaN prie didžiulių reikšmių, radio grupė be klaviatūros, per mažos lietimo zonos, Pro funkcijos, kurių dar nėra). Visos ištaisytos ir patikrintos.
-6. **Paleidimas** – GitHub → Vercel (automatinis deploy po kiekvieno `push`).
+6. **Paleidimas** – GitHub → Vercel (automatinis deploy po kiekvieno `push`), GitHub Actions tikrina testus, lint ir build.
 
 ## Paleidimas internete (Vercel)
 

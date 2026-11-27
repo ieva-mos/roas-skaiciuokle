@@ -17,7 +17,7 @@ Git: commit e045a48 (Ieva). Deploy: https://roas-skaiciuokle.vercel.app (Vercel 
 GitHub: https://github.com/ieva-mos/roas-skaiciuokle (vieša; commit el. paštas – noreply).
 Vercel ↔ GitHub prijungta (vercel git connect) – push į main = automatinis deploy.
 dd3edb5: icon.svg, opengraph-image (LT raidės patikrintos), sitemap, robots, NEXT_PUBLIC_SITE_URL Vercel'yje; gyvai patikrinta 200 + absoliutūs URL.
-Laukia: .github/workflows/ci.yml lokaliai, nepush'intas – gh token be `workflow` scope (`gh auth refresh -s workflow`).
+CI: .github/workflows/ci.yml (test, lint, build) – workflow scope gautas 2026-11-27.
 
 Įrankiai: git, gh, Cursor, Stripe CLI, Vercel CLI – įdiegti (2026-11-26).
 Kitas žingsnis: GitHub/Vercel/Stripe/Supabase paskyros (vartotojas), git commit, deploy.
